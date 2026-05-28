@@ -1,0 +1,24 @@
+E001;Caminata rápida;Cardiovascular;Básico;20;Caminar a ritmo constante manteniendo una postura recta y respiración controlada;1
+E002;Trote suave;Cardiovascular;Básico;25;Correr suavemente manteniendo un ritmo cómodo y estable durante todo el ejercicio;3
+E003;Bicicleta estática suave;Cardiovascular;Básico;20;Pedalear a baja intensidad manteniendo la espalda recta y un ritmo continuo;5
+E004;Plancha abdominal;Fuerza;Básico;10;Mantener el cuerpo alineado apoyando antebrazos y puntas de pies sin bajar la cadera;2
+E005;Sentadilla básica;Fuerza;Básico;15;Flexionar rodillas y cadera manteniendo la espalda recta y los pies firmes en el suelo;4
+E006;Flexiones apoyadas;Fuerza;Básico;12;Realizar flexiones con apoyo de rodillas manteniendo el abdomen firme y el movimiento controlado;6
+E007;Saltar la cuerda;Cardiovascular;Intermedio;15;Realizar saltos continuos con cuerda manteniendo coordinación y ritmo constante;2
+E008;Bicicleta moderada;Cardiovascular;Intermedio;25;Pedalear a intensidad media manteniendo una cadencia constante y respiración controlada;4
+E009;HIIT moderado;Cardiovascular;Intermedio;20;Alternar ejercicios rápidos con pausas cortas para elevar la frecuencia cardiaca de forma controlada;6
+E010;Remo con mancuerna;Fuerza;Intermedio;15;Tirar la mancuerna hacia el torso manteniendo la espalda recta y el movimiento controlado;1
+E011;Press banca;Fuerza;Intermedio;15;Acostado en un banco empujar la barra hacia arriba controlando la bajada y subida;3
+E012;Zancadas;Fuerza;Intermedio;18;Dar pasos largos flexionando ambas piernas y manteniendo el equilibrio durante el movimiento;5
+E013;Burpees;Cardiovascular;Avanzado;15;Realizar una flexión seguida de un salto vertical manteniendo continuidad e intensidad alta;1
+E014;Sprint en intervalos;Cardiovascular;Avanzado;20;Correr a alta velocidad durante intervalos cortos alternando con descansos breves;3
+E015;Escaladores;Cardiovascular;Avanzado;18;Llevar las rodillas al pecho de forma alternada manteniendo posición de plancha;5
+E016;Peso muerto;Fuerza;Avanzado;25;Levantar la barra desde el suelo manteniendo espalda firme y técnica controlada;2
+E017;Dominadas asistidas;Fuerza;Avanzado;20;Elevar el cuerpo hacia la barra usando espalda y brazos con movimiento controlado;4
+E018;Sentadilla con peso;Fuerza;Avanzado;25;Realizar sentadillas sosteniendo carga adicional y manteniendo estabilidad corporal;6
+E019;Sprint máximo;Cardiovascular;Alto rendimiento;20;Realizar carreras cortas de máxima intensidad con recuperación breve entre repeticiones;2
+E020;Circuito metabólico;Cardiovascular;Alto rendimiento;30;Completar una secuencia de ejercicios intensos con pausas mínimas entre movimientos;4
+E021;Saltos pliométricos;Cardiovascular;Alto rendimiento;18;Ejecutar saltos explosivos controlando la caída y manteniendo buena postura;6
+E022;Dominadas estrictas;Fuerza;Alto rendimiento;20;Elevar el cuerpo hasta superar la barra sin impulso y con control total del movimiento;1
+E023;Press militar pesado;Fuerza;Alto rendimiento;22;Empujar la barra sobre la cabeza manteniendo abdomen firme y espalda estable;3
+E024;Peso muerto avanzado;Fuerza;Alto rendimiento;30;Levantar una carga alta desde el suelo aplicando técnica correcta y control postural;5
